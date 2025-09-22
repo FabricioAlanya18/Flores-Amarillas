@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorpresa 💛</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        
+        body,
+        html {
+            height: 100%;
+            margin: 0;
+            font-family: 'Dancing Script', cursive;
+            overflow: hidden;
+            cursor: url('1.png'), auto !important;
+            user-select: none;
+        }
+        
+        .pagina-final {
+            background-image: url('fondo.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            position: relative;
+        }
+        
+        .background-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 186, 8, 0.1) 0%, rgba(255, 222, 89, 0.1) 50%, rgba(255, 186, 8, 0.1) 100%), radial-gradient(circle at center, rgba(255, 255, 255, 0.1) 0%, rgba(0, 0, 0, 0.2) 100%);
+            z-index: 1;
+            pointer-events: none;
+        }
+        
+        .contenido-final {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 2;
+            padding: 2rem;
+        }
+        
+        .elementos-container {
+            display: flex;
+            justify-content: flex-start;
+            align-items: flex-start;
+            width: 100%;
+            height: 100%;
+            padding: 2rem;
+        }
+        
+        #foto-enamorada {
+            width: clamp(200px, 22vw, 380px);
+            height: clamp(200px, 22vw, 380px);
+            border-radius: 50%;
+            object-fit: cover;
+            animation: floatPhoto 5s ease-in-out infinite 2s;
+            border: 5px solid #ffba08;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4), 0 0 40px rgba(255, 186, 8, 0.5), inset 0 0 20px rgba(255, 255, 255, 0.1);
+            position: relative;
+            left: 20%;
+            top: 250px;
+        }
+        
+        #codigo-qr {
+            width: clamp(220px, 22vw, 340px);
+            margin-top: 5rem;
+            animation: floatQR 4s ease-in-out infinite 1s;
+            border: none;
+            padding: 0;
+            box-shadow: none;
+            background: transparent;
+            position: relative;
+            left: 15%;
+        }
+        
+        @keyframes floatQR {
+            0%,
+            100% {
+                transform: translateY(0px) scale(1);
+            }
+            50% {
+                transform: translateY(-10px) scale(1.02);
+            }
+        }
+        
+        @keyframes floatPhoto {
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+    </style>
+</head>
+
+<body class="pagina-final">
+    <div class="background-overlay"></div>
+    <div class="contenido-final">
+        <div class="elementos-container">
+            <img src="novia.png" alt="Foto de mi enamorada" id="foto-enamorada">
+        </div>
+
+        <img src="qr.png" alt="Código QR Especial" id="codigo-qr">
+    </div>
+</body>
+
+</html>
